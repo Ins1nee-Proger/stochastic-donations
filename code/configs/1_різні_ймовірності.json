@@ -1,0 +1,43 @@
+{
+  "n_actors": 20000,
+  "steps_per_day": 1,
+  "activity": {
+    "type": "constant",
+    "level": 1.0
+  },
+  "groups": [
+    {
+      "name": "рідко (50%)",
+      "share": 0.5,
+      "p_donate": 0.002,
+      "amount": {
+        "type": "normal",
+        "mu": 500,
+        "sigma": 250,
+        "min_amount": 1.0
+      }
+    },
+    {
+      "name": "часто (30%)",
+      "share": 0.3,
+      "p_donate": 0.02,
+      "amount": {
+        "type": "normal",
+        "mu": 500,
+        "sigma": 250,
+        "min_amount": 1.0
+      }
+    },
+    {
+      "name": "постійні (20%)",
+      "share": 0.2,
+      "p_donate": 0.08,
+      "amount": {
+        "type": "normal",
+        "mu": 500,
+        "sigma": 250,
+        "min_amount": 1.0
+      }
+    }
+  ]
+}
