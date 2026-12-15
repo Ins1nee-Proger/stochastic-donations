@@ -24,8 +24,8 @@ python -m streamlit run app.py
 Перед першим запуском потрібно встановити бібліотеки (Python 3.11):
 
 ```
-git clone <адреса репозиторію>
-cd <папка репозиторію>/code
+git clone https://github.com/Ins1nee-Proger/stochastic-donations.git
+cd stochastic-donations/code
 python -m pip install -r requirements.txt
 ```
 
